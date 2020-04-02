@@ -6,3 +6,5 @@ We adapted the plots for Cpr and Rpr (loglog in state of semilogx too) and chose
 
 For each pair (Rpr-Cpr) of each situation we have now to simulate on LTSpice.
 
+![first lt spice sim](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/SimulationR%C3%A9sultat2kFreq10kR1.PNG)
+
