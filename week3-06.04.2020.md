@@ -8,3 +8,9 @@ We then added an OP-AMP to the measure circuit, so that the voltage in the earth
 
 ![opamp](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/opamp.png)
 
+Here is our updated LTspice.
+
+![ltspice updated](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/AmpliReducteurSonde.PNG)
+
+![sim updated](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/SimulationAmpliReducteur.PNG)
+
