@@ -4,7 +4,7 @@ We now have to balance the signal, because it's between [-Vref ; Vbatt - Vref] w
 
 ![schema updated](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/schemaUpdated.png)
 
-Vmeas is then not above 0.6V that must not be exceeded for our GPIO.
+Vmeas is then not above the 0.6V that must not be exceeded for our GPIO.
 
 Here is the opamp with 2 channels
 
