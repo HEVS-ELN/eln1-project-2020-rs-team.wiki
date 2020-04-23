@@ -1,0 +1,9 @@
+We then want to reamp the signal for our GPIO, so we add another opamp before the GPIO.
+
+We now have to balance the signal, because it's between [-Vref ; Vbatt - Vref] which is asymmetrical. So we add the right capacitor in series with the input signal.
+
+Here is the opamp with 2 channels
+
+![opamp 2 channels](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/opamp2chan.png)
+
+It uses 600nA per channel => 1.2uA, with 14kHz GBW and 3.5V/us SR.
