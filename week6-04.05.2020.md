@@ -9,6 +9,5 @@ Color scale is on the right side. They are ranging from very dry to very wet (on
 Work continues on Altium, we don't know yet if we will finish this week.
 
 ## Measure procedure
-* square wave generation
-        frequency = 2khz, time until stable = 50ms, measure time = 80ms (4000 measures, 100khz, 2 channels)
-* 
+* square wave generation : frequency = 2khz, time until stable = 50ms
+* ADC acquisition : frequency = 100khz, 2 signals, 4000 measures, measure time = 80ms
