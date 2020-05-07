@@ -11,3 +11,8 @@ Work continues on Altium, we don't know yet if we will finish this week.
 ## Measure procedure
 * square wave generation : frequency = 2khz, time until stable = 50ms
 * ADC acquisition : frequency = 100khz, 2 signals, 4000 measures, measure time = 80ms
+
+## Data Transfer
+To transfer the data we would ideally wake up on BLE notification from the mobile device, but, as it is the Holy Grail of low consumption, it is impossible yet. So we have to settle for a set check interval.
+
+
