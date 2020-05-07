@@ -19,4 +19,8 @@ To transfer the data we would ideally wake up on BLE notification from the mobil
 
 ![send strategy](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/send_strategy.png)
 
+## Power Consumption
+
+![power consumption](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/conso_roundup.png)
+
 
