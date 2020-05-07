@@ -2,7 +2,7 @@ Let's process our data. The output is on a scale from 0 to 9, with 0 soaking wet
 
 ![output img](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/output.png)
 
-They are ranging from very dry to very wet (only 5 datapoints are displayed here, as rectangles, one for each data sample set).
+Color scale is on the right side. They are ranging from very dry to very wet (only 5 datapoints are displayed here, as rectangles, one for each data sample set).
 
 Work continues on Altium, we don't know yet if we will finish this week.
 
