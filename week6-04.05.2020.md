@@ -4,5 +4,5 @@ Let's process our data. The output is on a scale from 0 to 9, with 0 soaking wet
 
 They are ranging from very dry to very wet (only 5 datapoints are displayed here, as rectangles, one for each data sample set).
 
-Work continues on Altium, we don't know if we will finish this week.
+Work continues on Altium, we don't know yet if we will finish this week.
 
