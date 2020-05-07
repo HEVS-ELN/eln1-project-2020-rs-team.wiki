@@ -12,7 +12,11 @@ Work continues on Altium, we don't know yet if we will finish this week.
 * square wave generation : frequency = 2khz, time until stable = 50ms
 * ADC acquisition : frequency = 100khz, 2 signals, 4000 measures, measure time = 80ms
 
+![measure strategy](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/measure_strategy.png)
+
 ## Data Transfer
 To transfer the data we would ideally wake up on BLE notification from the mobile device, but, as it is the Holy Grail of low consumption, it is impossible yet. So we have to settle for a set check interval.
+
+![send strategy](https://github.com/HEVS-ELN/eln1-project-2020-rs-team/blob/master/img/send_strategy.png)
 
 
